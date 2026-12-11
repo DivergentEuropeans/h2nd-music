@@ -5,35 +5,35 @@
       "code": "ar",
       "name": "العربية",
       "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Languages/ar.json",
-      "sha256": "49773be5ba34729ba37d3188e66c487afabbb68b57bae612519cfbde92bd4e88",
+      "sha256": "fd788c2259c79260b2a1a94f35b185f6a45ef101f2ddb4b3e0e55666a2d99ebd",
       "partial": false
     },
     {
       "code": "es",
       "name": "Español",
       "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Languages/es.json",
-      "sha256": "7f63924042ea9e56225ab894787795c969001d0f25f200ca07a4f0ea4ce3d47e",
+      "sha256": "d7ed3d2b3647f2c53dbf467b9c7652e8a1a3c0b00edc4c22b67eba28802984bd",
       "partial": false
     },
     {
       "code": "hi",
       "name": "हिन्दी",
       "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Languages/hi.json",
-      "sha256": "67a50284915761ff1388c08d8bbe5edea9f519285fb32c69babff9194c38cae1",
+      "sha256": "f9c6afd2a3d0857cac5d859efe2e12cff618018396f8de2ad42cc33670efcf31",
       "partial": false
     },
     {
       "code": "ru",
       "name": "Русский",
       "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Languages/ru.json",
-      "sha256": "612245d9435cff65beb8f62f81ff9cb9ee0001f32cc2314a95c3cd4ff8971836",
+      "sha256": "8d988ce52e97e57ad228535d099df156ad421df7916eb526e3d6bd53b5968f89",
       "partial": false
     },
     {
       "code": "zh-Hans",
       "name": "简体中文",
       "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Languages/zh-Hans.json",
-      "sha256": "fb0778e8e3a74bc816d00d046a90f93c68389c81813e5ff26ffef6f11195e857",
+      "sha256": "14a60175a31f7713e5f2db037cbfb7ba93670e6c7d8f8194a8f4d0d629b9657e",
       "partial": false
     }
   ]
