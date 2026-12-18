@@ -1,1 +1,1 @@
-# A public repo of some assets used for How to Not Die
+# A public repo of assets used for How to Not Die
