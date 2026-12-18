@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "name": "almusic34_432hz_tuned_meditative_harmony_mix",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/almusic34_432hz_tuned_meditative_harmony_mix.mp3",
+      "sha256": "910f64e1d0a865ccf78408ecd32acf6489697df39facb961eea7dad512cf1b83",
+      "bytes": 6869710
+    },
+    {
+      "name": "blue_prophets",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/blue_prophets.mp3",
+      "sha256": "a07d7041285aa7ef9665f86ab0aa0f6c32942f079daf9c938a0b079bffda9c82",
+      "bytes": 5292812
+    },
+    {
+      "name": "concert_kostry_v1",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/concert_kostry_v1.m4a",
+      "sha256": "bbf7e713e9d9ad13914b30216e83b7154c1f92af6e92ceea4dfb693b52edc8a7",
+      "bytes": 7585768
+    },
+    {
+      "name": "concert_mechty",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/concert_mechty.m4a",
+      "sha256": "47ec87c48835db43d39732f6084b0f3b836015d3d114bd47da7245174a5c0df0",
+      "bytes": 6838936
+    },
+    {
+      "name": "concert_u_tebya_v_glazah_v1",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/concert_u_tebya_v_glazah_v1.m4a",
+      "sha256": "c6ca404dd09a51bb3769b824776e4c78a91e008afa1694c3ea570f7fe8ca9e82",
+      "bytes": 5976463
+    },
+    {
+      "name": "concert_ya_idu_k_tebe_navstrechu_v2",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/concert_ya_idu_k_tebe_navstrechu_v2.m4a",
+      "sha256": "31b2e848f764f564b04682bb839c345fa62341413996883c5605ecfd87d84233",
+      "bytes": 5339010
+    },
+    {
+      "name": "korobeiniki_music_box_recreation",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/korobeiniki_music_box_recreation.mp3",
+      "sha256": "eaf0ed3389ea98105db342e2520c1bb1b7ad0c46ce41be4ab3d08bc1eac1301a",
+      "bytes": 1184004
+    },
+    {
+      "name": "moonlight_sonata_op27_no2_iii_presto",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/moonlight_sonata_op27_no2_iii_presto.mp3",
+      "sha256": "d024c31f21b4fed029b9b3f6ef34eb4744d5cba2596b50e67e247c3ceb8bf1ab",
+      "bytes": 14199940
+    },
+    {
+      "name": "music_fortune",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/music_fortune.mp3",
+      "sha256": "ab5cb08483abe63edd2a2ce4d843ad8f3073fcbb4a738a94f6b7529df3e1b437",
+      "bytes": 10222911
+    },
+    {
+      "name": "music_leisure",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/music_leisure.mp3",
+      "sha256": "793e6ffda56e28691998b90a55bdaf0f2bccb8950cd8a7ee9ef7421c4ebbafdb",
+      "bytes": 8258104
+    },
+    {
+      "name": "nocturne_op9_no2",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/nocturne_op9_no2.mp3",
+      "sha256": "8a660aed3a03e2cfcd25f0d2fe2b4fb6fbaee8384528ec6fff7dcf379dd87c6d",
+      "bytes": 6790291
+    },
+    {
+      "name": "song1",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/song1.m4a",
+      "sha256": "e6a6cf6efc18ab8210e3cda80b3474c387dd7bf3b7ae464892501ee9d56d840e",
+      "bytes": 4241421
+    },
+    {
+      "name": "song2",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/song2.m4a",
+      "sha256": "01a134bbabcc6794361067419e872d6b1cb6ea3c2f6352b246d16c57ba411614",
+      "bytes": 3240137
+    },
+    {
+      "name": "song3",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/song3.m4a",
+      "sha256": "bf722011e01e01c5e856609fb1e44b03ca7b9df41517c2595279b9be11f02a17",
+      "bytes": 6017103
+    },
+    {
+      "name": "temp_music",
+      "url": "https://raw.githubusercontent.com/DivergentEuropeans/h2nd-music/main/Music/HighQuality/temp_music.mp3",
+      "sha256": "cadd2666c5571e12fafdb21697b26aef6f196a5a9c28e708129870167679991d",
+      "bytes": 8945229
+    }
+  ]
+}
